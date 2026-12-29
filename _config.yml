@@ -71,7 +71,7 @@ skills:
     - Shainin Red X
 
 # Contact form: create a Formspree account and paste your form link here.
-formspree-key: https://formspree.io/f/xrpkjaqj
+formspree-key: https://formspree.io/f/{xrpkjaqj}
 
 # Active theme (update this to switch themes). Keep the indentation the same.
 colors:
