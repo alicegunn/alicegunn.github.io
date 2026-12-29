@@ -4,14 +4,14 @@
 # yourself editing it often, consider using Jekyll's data files instead.
 
 # Main Page Setup
-title: Alice Gunn | Biomedical Engineering Portfolio  # shows in the browser tab
+title: Alice Gunn's BME Portfolio  # shows in the browser tab
 
 # Hero Section
 name: Alice Gunn
 headline: Biomedical engineering student at Scripps College
 description: >- # keep this line. It joins the lines below into one paragraph
   I'm interested in medical device engineering and wet-lab research,
-  and I'm exploring bio-interfaces and neuroprosthetics.
+  and I'm currently exploring bio-interfaces and neuroprosthetics.
 
 # Place your profile image in /assets/images/profile-image/ and edit the file name
 profile_image: ./assets/images/profile-image/avatar.jpeg
@@ -22,7 +22,7 @@ resume-url: https://drive.google.com/file/d/1eUVwV7FVy0YY_8umgtHBdEBLqD-bDAsq/vi
 # External links show up as small icons next to your name.
 # Enter only your url slug. Icons with empty entries will not appear.
 external-links:
-  linkedin: alice-gunn-b86b9b409/    # https://www.linkedin.com/in/{your url slug}
+  linkedin: alice-gunn-b86b9b409   # https://www.linkedin.com/in/{your url slug}
   github: alicegunn    # https://github.com/{your url slug}
   stackoverflow:       # https://stackoverflow.com/users/{your url slug}
   medium:              # https://medium.com/@{your url slug}
@@ -40,13 +40,10 @@ skills:
     - SolidWorks
     - Onshape
     - Blender
-  - category: Electronics & PCB Design
+  - category: Electronics
     tools:
-    - Altium Designer
-    - KiCad
-    - Eagle
-    - Arduino / Raspberry Pi
-    - Breadboard circuit testing
+    - ESP32
+    - Breadboarding
   - category: Programming & Data Analysis
     tools:
     - Python
@@ -74,7 +71,7 @@ skills:
     - Shainin Red X
 
 # Contact form: create a Formspree account and paste your form link here.
-formspree-key: https://formspree.io/f/{8-digit key}
+formspree-key: https://formspree.io/f/xrpkjaqj
 
 # Active theme (update this to switch themes). Keep the indentation the same.
 colors:
