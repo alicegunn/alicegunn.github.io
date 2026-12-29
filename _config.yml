@@ -7,17 +7,15 @@
 
 # Main Page Setup
 
-title: alice gunn's portfolio  # This is what shows up in the tab of the browser
+title: alice gunn's portfolio  #This is what shows up in the tab of the browser
 
 
 
 # Hero Section
 name: Alice Gunn
-headline: hello
+headline: 
 description: >- # dont remove this line. this will ignore all new lines until the next section
-  Write an awesome intro and discuss your highlights and qualification. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  Biomedical Engineering Student at Scripps College | Interested in Medical Device Engineering & Wet-Lab Research | Exploring Bio-Interfaces & Neuroprosthetics
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
 profile_image: ./assets/images/profile-image/avatar.jpeg
@@ -31,9 +29,9 @@ resume-url: https://drive.google.com/file/d/1eUVwV7FVy0YY_8umgtHBdEBLqD-bDAsq/vi
 # Set up external links - this will show up as small icons next to your name.
 
 external-links:    # input only your own url slug. The icons with missing entries will not appear.
-  linkedin: test    # https://www.linkedin.com/in/{your url slug} 
-  github: leea12    # https://github.com/{your url slug} 
-  stackoverflow: test      # https://stackoverflow.com/users/{your url slug}
+  linkedin: alice-gunn-b86b9b409/    # https://www.linkedin.com/in/{your url slug} 
+  github: alicegunn    # https://github.com/{your url slug} 
+  stackoverflow:       # https://stackoverflow.com/users/{your url slug}
   medium:            # https://medium.com/@{your url slug} 
   x-twitter:   # https://x.com/{your url slug} 
   threads:            # https://threads.net/@{your url slug} 
@@ -49,12 +47,7 @@ skills:
     tools:
     - Onshape
     - Solidworks
-    - Creo
-    - Fusion 360 (Autodesk)
-    - Blender (for complex shapes or animations)
-    - Siemens NX
-    - Inventor (Autodesk)
-    - CATIA (Dassault Systèmes)
+    - Blender
   - category: Prototyping
     tools:
     - SLA
@@ -94,13 +87,12 @@ formspree-key:   https://formspree.io/f/{8-digit key}
 
 # Active theme (Updatethis to switch themes). Make sure to keep the indentation the samne.
 colors: # this is the basic theme
-  text: "#1a1c20"
-  border: "#ddd"
-  link: "#4a76ee"
-  highlight: "#0c0cf2"
-  background: "#ffffff"
-  light_background: "#f3f5fb"
-
+  text: "#2d2d2d"
+  border: "#f8e2e2"
+  link: "#ff8fa3"
+  highlight: "#ff4d6d"
+  background: "#fff8f8"
+  light_background: "#fff5f6"
 # A few examples. 
 basic theme:
   text: "#1a1c20"
